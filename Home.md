@@ -1,0 +1,1 @@
+Welcome to the macro-recorder-plugin wiki!
